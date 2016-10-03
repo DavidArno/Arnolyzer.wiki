@@ -11,7 +11,7 @@ These wiki pages reflect the state of the project in development, per the last c
 <table>
 <tr>
   <td><strong>Status</strong></td>
-  <td>Planned for a future release</td>
+  <td>Implemented</td>
 </tr>
 <tr>
   <td><strong>Description</strong></td>
@@ -37,8 +37,20 @@ These wiki pages reflect the state of the project in development, per the last c
 
 ## How to fix violations ##
 
-Not yet implemented.
+There currently aren't any implemented code-fixes for this rule.
 
 ## How to suppress violations ##
 
-Not yet implemented.
+This rule can be suppressed using the following attributes: 
+
+**[MutableParameter]**<br/>A method annotated with MutableParameter attribute is allowed to have parameters that change value (ie canbe reassigned. The parameters affected must be named in the MutableParameter attribute attribute, eg
+````cs
+[MutableParameter attribute("p1")]
+public void F(int p1, int p2)
+{
+    p1 = 1;
+p2 = 2;
+}
+````
+would result in no errors over the reassignment of `p1`.
+Multiple variables can be supplied to the attribute, eg [MutableParameter attribute("p1", "p2")]

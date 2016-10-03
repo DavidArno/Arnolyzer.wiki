@@ -11,11 +11,11 @@ These wiki pages reflect the state of the project in development, per the last c
 <table>
 <tr>
   <td><strong>Status</strong></td>
-  <td>Planned for a future release</td>
+  <td>Implemented</td>
 </tr>
 <tr>
   <td><strong>Description</strong></td>
-  <td>Variables should be treated as immutable and only assigned to once</td>
+  <td>Variables should be treated as immutable and should not be overwritten</td>
 </tr>
 <tr>
   <td><strong>Category</strong></td>
@@ -37,8 +37,19 @@ These wiki pages reflect the state of the project in development, per the last c
 
 ## How to fix violations ##
 
-Not yet implemented.
+There currently aren't any implemented code-fixes for this rule.
 
 ## How to suppress violations ##
 
-Not yet implemented.
+This rule can be suppressed using the following attributes: 
+
+**[MutableVariable]**<br/>A method annotated with MutableVariable attribute is allowed to have variables that change value (ie canbe reassigned. The variables affected must be named in the MutableVariable attribute attribute, eg
+````cs
+[MutableVariable attribute("var1")]
+public void F()
+{
+    var var1 = 1;
+var1 = 2;
+}
+````
+Multiple variables can be supplied to the attribute, eg [MutableVariable attribute("var1", "var2")]

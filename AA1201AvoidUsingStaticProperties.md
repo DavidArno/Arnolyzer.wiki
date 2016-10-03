@@ -11,7 +11,7 @@ These wiki pages reflect the state of the project in development, per the last c
 <table>
 <tr>
   <td><strong>Status</strong></td>
-  <td>Planned for a future release</td>
+  <td>Implemented</td>
 </tr>
 <tr>
   <td><strong>Description</strong></td>
@@ -37,8 +37,10 @@ These wiki pages reflect the state of the project in development, per the last c
 
 ## How to fix violations ##
 
-Not yet implemented.
+There currently aren't any implemented code-fixes for this rule.
 
 ## How to suppress violations ##
 
-Not yet implemented.
+This rule can be suppressed using the following attributes: 
+
+**[GlobalState]**<br/>A field or property annotated with GlobalState attribute is allowed to be static as it is explicitly declaring its need to be "globally" accessible.

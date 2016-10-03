@@ -48,6 +48,14 @@ Thus far, the analyzers implemented are:
 * [AA1000 - Static Methods Should Not Be Void](AA1000StaticMethodsShouldNotBeVoid.md)
 * [AA1001 - Static Methods Should Have At Least One Parameter](AA1001StaticMethodsShouldHaveAtLeastOneParameter.md)
 
+**Immutability Analyzers**
+* [AA1300 - Parameters Should Not Be Modified](AA1300ParametersShouldNotBeModified.md)
+* [AA1301 - Variables Should Be Assigned Once Only](AA1301VariablesShouldBeAssignedOnceOnly.md)
+
+**Global State Analyzers**
+* [AA1200 - Avoid Using Static Fields](AA1200AvoidUsingStaticFields.md)
+* [AA1201 - Avoid Using Static Properties](AA1201AvoidUsingStaticProperties.md)
+
 **Encapsulation Analyzers**
 * [AA1100 - Interface Properties Should Be Read-Only](AA1100InterfacePropertiesShouldBeReadOnly.md)
 * [AA1101 - Class Properties Should Be Publicly Read-Only](AA1101ClassPropertiesShouldBePubliclyReadOnly.md)
@@ -71,14 +79,6 @@ The following analyzers are planned for future releases of Arnolyzer, but haven'
 **Pure-Function Analyzers**
 * [AA1002 - Static Methods Should Not Access State](AA1002StaticMethodsShouldNotAccessState.md)
 * [AA1003 - Static Methods Should Not Create State](AA1003StaticMethodsShouldNotCreateState.md)
-
-**Immutability Analyzers**
-* [AA1300 - Parameters Should Not Be Modified](AA1300ParametersShouldNotBeModified.md)
-* [AA1301 - Variables Should Be Assigned Once Only](AA1301VariablesShouldBeAssignedOnceOnly.md)
-
-**Global State Analyzers**
-* [AA1200 - Avoid Using Static Fields](AA1200AvoidUsingStaticFields.md)
-* [AA1201 - Avoid Using Static Properties](AA1201AvoidUsingStaticProperties.md)
 
 **Single Responsibilty Analyzers**
 * [AA2101 - Method Too Long](AA2101MethodTooLong.md)
